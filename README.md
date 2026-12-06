@@ -53,6 +53,15 @@ Yes. Choose phone folders and PoolDrive uploads new and changed files on a sched
 **Which languages are supported?**
 English, Hindi, Spanish, Portuguese (Brazil), Indonesian, Russian, Arabic, Bengali, Turkish, Vietnamese, Urdu, French, German, Tamil, Telugu and Japanese.
 
+
+## Guides
+
+- [Automatic Photo and WhatsApp Media Backup to Several Clouds](https://smartrixlabs.github.io/pooldrive/guides/automatic-photo-whatsapp-backup.html)
+- [How to Combine Multiple Google Drive Accounts on Android](https://smartrixlabs.github.io/pooldrive/guides/combine-google-drive-accounts.html)
+- [Manage Google Drive, OneDrive and Dropbox in One Android App](https://smartrixlabs.github.io/pooldrive/guides/google-drive-onedrive-dropbox-one-app.html)
+- [Get More Cloud Storage on Android Using Accounts You Own](https://smartrixlabs.github.io/pooldrive/guides/more-free-cloud-storage-android.html)
+- [Telegram as Cloud Storage for Backups: How It Works and Limits](https://smartrixlabs.github.io/pooldrive/guides/telegram-cloud-storage-backup.html)
+
 ---
 
 **Keywords:** merge google drive accounts, combine cloud storage, multiple google drive accounts, cloud storage aggregator android, telegram cloud storage, free cloud backup, photo backup app
